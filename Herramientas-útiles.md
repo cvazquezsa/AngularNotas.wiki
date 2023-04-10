@@ -20,3 +20,15 @@
 - Soporte para alertas y modales de confirmación, entrada de texto, y más.
 - Permite la personalización completa de estilos y comportamiento.
 - Compatible con Promesas y async/await para un flujo de trabajo asíncrono.
+
+## EntityFrameworkCore.SqlServer.NetTopologySuite
+
+**EntityFrameworkCore.SqlServer.NetTopologySuite** es una extensión para el ORM Entity Framework Core que permite trabajar con tipos de datos geoespaciales en SQL Server utilizando la biblioteca NetTopologySuite. Con esta extensión, se pueden realizar consultas espaciales complejas y manipular objetos geoespaciales en el modelo de datos de la aplicación de manera sencilla.
+
+### Características principales
+
+- Soporte para tipos de datos geoespaciales en el modelo de datos de Entity Framework Core.
+- Permite la realización de consultas espaciales en SQL Server utilizando la biblioteca NetTopologySuite.
+- Facilita la manipulación de objetos geoespaciales en el modelo de datos de la aplicación.
+- Integración completa con Entity Framework Core, permitiendo el uso de todas sus funcionalidades y características.
+- Fácil de instalar y configurar en cualquier proyecto de .NET que utilice Entity Framework Core.
